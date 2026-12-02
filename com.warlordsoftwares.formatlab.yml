@@ -145,7 +145,7 @@ modules:
     sources:
       - type: archive
         url: https://warlordsoftwares.com/static/app_builds/flatpak/FLATPAK_FORMAT_LAB.tar.gz
-        sha256: a245fcea3c188ef32f474835af063bbc25c002f56ded782f98085ace5091188a
+        sha256: fff776fa41eafb2002a9c33d482ed5b3df83e0e7321e8cefee297e3f81c96183
 
 
 
